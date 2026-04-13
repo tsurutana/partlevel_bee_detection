@@ -1,0 +1,15 @@
+# BEE_DATASET_TOH - bee_wholebody only
+# YOLOv11 dataset configuration
+
+# データセットのパス（絶対パスまたは相対パス）
+path: yolo_bee_dataset_wholebody  # データセットのルートディレクトリ
+train: train/images  # 訓練画像のパス（pathからの相対パス）
+val: val/images      # 検証画像のパス
+test: test/images    # テスト画像のパス（オプション）
+
+# クラス数
+nc: 1
+
+# クラス名
+names:
+  0: bee_wholebody

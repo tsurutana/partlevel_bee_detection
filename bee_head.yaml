@@ -1,0 +1,11 @@
+# Bee Head Detection Dataset Configuration
+
+# Dataset paths
+path: yolo_bee_dataset_head  # dataset root dir
+train: train/images  # train images (relative to 'path')
+val: val/images      # val images (relative to 'path')
+test: test/images    # test images (relative to 'path')
+
+# Classes
+nc: 1  # number of classes
+names: ['bee_head']  # class names
